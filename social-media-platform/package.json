@@ -24,18 +24,18 @@
     "db:studio": "prisma studio"
   },
   "dependencies": {
-    "@iconify-json/lucide": "^1.2.145",
-    "@nuxt/ui": "^4.12.0",
+    "@iconify-json/lucide": "^1.2.161",
+    "@nuxt/ui": "^4.13.1",
     "@pinia/nuxt": "^1.0.3",
     "@prisma/adapter-pg": "^7.10.1",
     "@prisma/client": "^7.10.1",
     "bcryptjs": "^3.0.3",
     "date-fns": "^4.4.0",
-    "jose": "^6.2.12",
-    "nuxt": "^4.6.2",
+    "jose": "^6.2.18",
+    "nuxt": "^4.7.0",
     "pg": "^8.23.1",
     "pinia": "^4.1.0",
-    "tailwindcss": "^4.3.3",
+    "tailwindcss": "^4.3.5",
     "vue": "^3.5.44",
     "vue-router": "^5.4.0",
     "zod": "^4.6.7"
@@ -43,17 +43,17 @@
   "devDependencies": {
     "@nuxt/eslint": "^1.17.0",
     "@nuxt/test-utils": "^4.3.4",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "@types/pg": "^8.23.1",
-    "@vitest/coverage-v8": "^5.0.5",
-    "@vue/test-utils": "^2.5.1",
-    "eslint": "^10.13.0",
-    "happy-dom": "^21.0.3",
+    "@vitest/coverage-v8": "^5.1.2",
+    "@vue/test-utils": "^2.6.0",
+    "eslint": "^10.16.0",
+    "happy-dom": "^21.0.4",
     "prisma": "^7.10.1",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3",
     "vitest": "^5.0.5",
-    "vue-tsc": "^3.3.13"
+    "vue-tsc": "^3.3.14"
   },
   "engines": {
     "node": ">=24.0.0"
